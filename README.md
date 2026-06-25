@@ -2,7 +2,7 @@
 Online Department Store
 # OzGalore 🇦🇺
 
-OzGalore is a project focused on showcasing and sharing Australian-themed products, content, or services (customize based on your use case). This repository contains the source code and assets for the OzGalore platform.
+OzGalore is a project focused on showcasing and sharing Australian-themed products, content. This repository contains the source code and assets for the OzGalore platform.
 
 ---
 
@@ -18,8 +18,6 @@ OzGalore is a project focused on showcasing and sharing Australian-themed produc
 
 ## 🛠️ Tech Stack
 
-*(Update this based on your actual project)*
-
 - HTML5 / CSS3 / JavaScript
 - React / Next.js (if applicable)
 - Node.js / Express (if backend exists)
@@ -32,4 +30,4 @@ OzGalore is a project focused on showcasing and sharing Australian-themed produc
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/ozgalore.git
+git clone https://github.com/megagrocery/ozgalore.git
