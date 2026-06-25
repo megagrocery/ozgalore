@@ -1,6 +1,6 @@
 # ozgalore
 Online Department Store
-# OzGalore 🇦🇺
+# https://ozgalore.au/
 
 OzGalore is a project focused on showcasing and sharing Australian-themed products, content. This repository contains the source code and assets for the OzGalore platform.
 
